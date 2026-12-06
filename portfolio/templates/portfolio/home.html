@@ -1,0 +1,481 @@
+{% extends 'portfolio/base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- ================= HERO SECTION ================= -->
+<section class="hero-section" id="home" aria-labelledby="hero-heading">
+    <!-- Subtle floating decorative accents -->
+    <div class="hero-decor hero-decor-1" aria-hidden="true"></div>
+    <div class="hero-decor hero-decor-2" aria-hidden="true"></div>
+
+    <div class="container hero-grid">
+        <div class="hero-content reveal">
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                <span>Personal Portfolio &middot; Student &amp; Creative</span>
+            </div>
+
+            <h1 class="hero-name" id="hero-heading">
+                Linaysa P. <span class="italic-accent">Kasim</span>
+            </h1>
+
+            <p class="hero-headline">
+                Embracing curiosity, creativity, music, and every step toward a bright future.
+            </p>
+
+            <p class="hero-intro">
+                A dedicated student with a love for storytelling, melody, design, and learning new things—welcoming you into a calm, personal space that reflects who I am and what inspires me.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#about" class="btn btn-primary">
+                    <span>Explore My Portfolio</span>
+                    <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Get In Touch</span>
+                </a>
+            </div>
+
+            <div class="hero-meta">
+                <div class="hero-meta-item">
+                    <span class="meta-label">Focus</span>
+                    <span class="meta-value">Studies &amp; Creative Growth</span>
+                </div>
+                <span class="meta-divider" aria-hidden="true"></span>
+                <div class="hero-meta-item">
+                    <span class="meta-label">Passions</span>
+                    <span class="meta-value">Music, Stories &amp; Design</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+            <div class="portrait-stage">
+                <div class="portrait-backdrop" aria-hidden="true"></div>
+                <div class="portrait-frame-outline" aria-hidden="true"></div>
+                <figure class="portrait-card">
+                    <img
+                        src="{% static 'portfolio/images/linaysa-portrait.jpg' %}"
+                        alt="Portrait of Linaysa P. Kasim"
+                        class="portrait-img"
+                        width="772"
+                        height="1024"
+                        fetchpriority="high"
+                    >
+                </figure>
+                <div class="portrait-note">
+                    <span class="portrait-note-dot" aria-hidden="true"></span>
+                    <span>Linaysa P. Kasim</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a href="#introduction" class="scroll-cue" aria-label="Scroll to Introduction">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-line"></span>
+    </a>
+</section>
+
+<!-- ================= INTRODUCTION SECTION ================= -->
+<section class="section intro-section" id="introduction" aria-labelledby="intro-heading">
+    <div class="container intro-grid">
+        <div class="intro-media reveal">
+            <div class="editorial-frame">
+                <img
+                    src="{% static 'portfolio/images/intro-editorial.jpg' %}"
+                    alt="Soft aesthetic floral and creative inspiration scene"
+                    loading="lazy"
+                >
+            </div>
+            <p class="media-caption">01 / A quiet welcome to my personal space</p>
+        </div>
+
+        <div class="intro-copy reveal reveal-delay-1">
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                <span>Introduction</span>
+            </div>
+
+            <h2 class="section-title" id="intro-heading">
+                Hello! Welcome to my <span class="italic-accent">personal portfolio!</span>
+            </h2>
+
+            <p class="intro-lead">
+                I’m Linaysa P. Kasim, a student who enjoys exploring my interests and learning new things. I like spending time playing online games, singing, dancing, watching movies, sleeping, and reading Wattpad stories. These hobbies help me relax, have fun, and enjoy my free time.
+            </p>
+
+            <div class="intro-tags" aria-label="Personal Interests">
+                <span>Online Games</span>
+                <span>Singing</span>
+                <span>Dancing</span>
+                <span>Movies &amp; Rest</span>
+                <span>Wattpad Stories</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= ABOUT ME SECTION ================= -->
+<section class="section about-section section-tinted" id="about" aria-labelledby="about-heading">
+    <div class="container">
+        <div class="section-header reveal">
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                <span>About Me</span>
+            </div>
+            <h2 class="section-title" id="about-heading">
+                My Life as a <span class="italic-accent">Student</span>
+            </h2>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-narrative reveal">
+                <div class="narrative-block">
+                    <span class="narrative-num">I</span>
+                    <p>
+                        I am a student who continues to learn, grow, and work toward my dreams. I try my best to manage my school responsibilities while making time for the things I enjoy. Each experience helps me become more responsible and confident.
+                    </p>
+                </div>
+
+                <div class="narrative-divider" aria-hidden="true"></div>
+
+                <div class="narrative-block">
+                    <span class="narrative-num">II</span>
+                    <p>
+                        Being a student teaches me patience, time management, and perseverance. I know that learning can be challenging, but I believe that with effort and determination, I can reach my goals.
+                    </p>
+                </div>
+
+                <div class="narrative-divider" aria-hidden="true"></div>
+
+                <div class="narrative-block">
+                    <span class="narrative-num">III</span>
+                    <p>
+                        My goal is to finish my studies, continue improving myself, and build a good future. I believe that every step I take in learning brings me closer to achieving my dreams.
+                    </p>
+                </div>
+
+                <div class="about-pillars">
+                    <div class="pillar-item">
+                        <span class="pillar-title">Patience</span>
+                        <span class="pillar-sub">Growing at my own pace</span>
+                    </div>
+                    <div class="pillar-item">
+                        <span class="pillar-title">Time Management</span>
+                        <span class="pillar-sub">Balancing study &amp; joy</span>
+                    </div>
+                    <div class="pillar-item">
+                        <span class="pillar-title">Perseverance</span>
+                        <span class="pillar-sub">Moving closer to my dreams</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-visual reveal reveal-delay-1">
+                <div class="about-photo-wrap">
+                    <img
+                        src="{% static 'portfolio/images/about-student.jpg' %}"
+                        alt="Minimalist student study desk with books and warm light"
+                        loading="lazy"
+                    >
+                </div>
+                <blockquote class="editorial-quote">
+                    “Every step I take in learning brings me closer to achieving my dreams.”
+                </blockquote>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= HOBBIES SECTION ================= -->
+<section class="section hobbies-section" id="hobbies" aria-labelledby="hobbies-heading">
+    <div class="container">
+        <div class="section-header section-header-split reveal">
+            <div>
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    <span>My Hobbies</span>
+                </div>
+                <h2 class="section-title" id="hobbies-heading">
+                    My Favorite <span class="italic-accent">Activities</span>
+                </h2>
+            </div>
+            <p class="section-lead">
+                During my free time, I enjoy hobbies that make me happy, entertained, and relaxed. I like trying different activities and spending time doing things I love.
+            </p>
+        </div>
+
+        <div class="hobbies-grid">
+            {% for hobby in hobbies %}
+            <article class="hobby-card reveal" style="--stagger: {{ forloop.counter0 }};">
+                <div class="hobby-image-wrap">
+                    <img
+                        src="{% static hobby.image %}"
+                        alt="{{ hobby.alt }}"
+                        class="hobby-image"
+                        loading="lazy"
+                    >
+                    <span class="hobby-number">{{ hobby.number }}</span>
+                </div>
+                <div class="hobby-body">
+                    <span class="hobby-tag">{{ hobby.tag }}</span>
+                    <h3 class="hobby-title">{{ hobby.title }}</h3>
+                    <p class="hobby-desc">{{ hobby.description }}</p>
+                </div>
+                <div class="hobby-accent-bar" aria-hidden="true"></div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- ================= PROJECT OVERVIEW SECTION ================= -->
+<section class="section work-section section-tinted" id="work" aria-labelledby="work-heading">
+    <div class="container">
+        <div class="section-header reveal">
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                <span>Project Overview</span>
+            </div>
+            <h2 class="section-title" id="work-heading">
+                My Portfolio <span class="italic-accent">Project</span>
+            </h2>
+        </div>
+
+        <div class="work-grid">
+            <div class="work-summary reveal">
+                <p class="work-summary-lead">
+                    Designed as a refined, responsive digital home for Linaysa P. Kasim—combining soft feminine editorial aesthetics with clean Django architecture and thoughtful interactive motion.
+                </p>
+
+                <div class="reference-card">
+                    <span class="reference-label">Primary Design Reference</span>
+                    <a
+                        href="https://rence23.pythonanywhere.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="reference-link"
+                    >
+                        <span>https://rence23.pythonanywhere.com/</span>
+                        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                            <path d="M6 14L14 6M14 6H8M14 6V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <p class="reference-note">
+                        Used as inspiration for visual presentation, balanced layout rhythm, smooth animations, and interactive polish—reimagined with an original soft-pink and mauve editorial identity.
+                    </p>
+                </div>
+
+                <div class="design-system-bar">
+                    <div class="palette-group">
+                        <span class="ds-label">Color Palette</span>
+                        <div class="swatches">
+                            <span class="swatch" title="Soft Pink #F8C8DC"><i style="background:#F8C8DC"></i>#F8C8DC</span>
+                            <span class="swatch" title="White #FFFFFF"><i style="background:#FFFFFF"></i>#FFFFFF</span>
+                            <span class="swatch" title="Mauve #A65D78"><i style="background:#A65D78"></i>#A65D78</span>
+                        </div>
+                    </div>
+                    <div class="type-group">
+                        <span class="ds-label">Typography</span>
+                        <span class="type-pair">Playfair Display &amp; Poppins</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-points reveal reveal-delay-1">
+                {% for point in project_points %}
+                <div class="work-point-row">
+                    <span class="work-point-index">{{ point.index }}</span>
+                    <div class="work-point-content">
+                        <h3>{{ point.title }}</h3>
+                        <p>{{ point.detail }}</p>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= TOOLKIT / SKILLS SECTION ================= -->
+<section class="section toolkit-section" id="toolkit" aria-labelledby="toolkit-heading">
+    <div class="container">
+        <div class="section-header section-header-split reveal">
+            <div>
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    <span>Toolkit &amp; Skills</span>
+                </div>
+                <h2 class="section-title" id="toolkit-heading">
+                    Creative &amp; Technical <span class="italic-accent">Toolkit</span>
+                </h2>
+            </div>
+            <p class="section-lead">
+                The design software and web technologies I explore to shape visual ideas, edit media, and build responsive web experiences.
+            </p>
+        </div>
+
+        <div class="toolkit-category reveal">
+            <div class="category-heading">
+                <span class="category-index">01</span>
+                <h3>Design Tools</h3>
+                <span class="category-rule" aria-hidden="true"></span>
+            </div>
+
+            <div class="tools-grid tools-grid-3">
+                {% for tool in design_tools %}
+                <article class="tool-card">
+                    <div class="tool-logo-box">
+                        {% include 'portfolio/partials/tool_logo.html' with key=tool.key %}
+                    </div>
+                    <div class="tool-info">
+                        <h4 class="tool-name">{{ tool.name }}</h4>
+                        <span class="tool-role">{{ tool.role }}</span>
+                        <p class="tool-summary">{{ tool.summary }}</p>
+                    </div>
+                </article>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="toolkit-category reveal">
+            <div class="category-heading">
+                <span class="category-index">02</span>
+                <h3>Development Tools</h3>
+                <span class="category-rule" aria-hidden="true"></span>
+            </div>
+
+            <div class="tools-grid tools-grid-4">
+                {% for tool in dev_tools %}
+                <article class="tool-card">
+                    <div class="tool-logo-box">
+                        {% include 'portfolio/partials/tool_logo.html' with key=tool.key %}
+                    </div>
+                    <div class="tool-info">
+                        <h4 class="tool-name">{{ tool.name }}</h4>
+                        <span class="tool-role">{{ tool.role }}</span>
+                        <p class="tool-summary">{{ tool.summary }}</p>
+                    </div>
+                </article>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="section contact-section section-tinted" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+        <div class="section-header reveal">
+            <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                <span>Contact</span>
+            </div>
+            <h2 class="section-title" id="contact-heading">
+                Let’s <span class="italic-accent">Connect</span>
+            </h2>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-details reveal">
+                <p class="contact-lead">
+                    Whether you would like to say hello, share a creative idea, or collaborate on a student project, I would love to hear from you.
+                </p>
+
+                <div class="contact-info-list">
+                    <div class="contact-info-item">
+                        <div class="contact-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.6"/>
+                                <path d="M5 20C5 16.6863 8.13401 14 12 14C15.866 14 19 16.6863 19 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Name</span>
+                            <p class="contact-value">{{ contact_info.name }}</p>
+                        </div>
+                    </div>
+
+                    <a href="tel:{{ contact_info.phone }}" class="contact-info-item contact-info-link">
+                        <div class="contact-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M6.5 4.5H9.5L11 8.5L9 10C10.1 12.2 11.8 13.9 14 15L15.5 13L19.5 14.5V17.5C19.5 18.6 18.6 19.5 17.5 19.5C10.6 19.5 4.5 13.4 4.5 6.5C4.5 5.4 5.4 4.5 6.5 4.5Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Phone Number</span>
+                            <p class="contact-value">{{ contact_info.phone }}</p>
+                        </div>
+                    </a>
+
+                    <a href="mailto:{{ contact_info.email }}" class="contact-info-item contact-info-link">
+                        <div class="contact-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/>
+                                <path d="M4.5 7L12 12.5L19.5 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="contact-label">Email Address</span>
+                            <p class="contact-value">{{ contact_info.email }}</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form-card reveal reveal-delay-1">
+                <div class="form-feedback-region" id="formFeedback" role="status" aria-live="polite">
+                    {% if messages %}
+                        {% for message in messages %}
+                        <div class="alert alert-{{ message.tags }}">
+                            <span>{{ message }}</span>
+                        </div>
+                        {% endfor %}
+                    {% endif %}
+                </div>
+
+                <form method="post" action="{% url 'portfolio:home' %}#contact" class="contact-form" id="contactForm" novalidate>
+                    {% csrf_token %}
+
+                    <div class="form-row-2">
+                        <div class="form-group {% if form.full_name.errors %}has-error{% endif %}" data-field="full_name">
+                            <label for="{{ form.full_name.id_for_label }}">{{ form.full_name.label }} <span class="req">*</span></label>
+                            {{ form.full_name }}
+                            <span class="field-error" data-error-for="full_name">{% if form.full_name.errors %}{{ form.full_name.errors.0 }}{% endif %}</span>
+                        </div>
+
+                        <div class="form-group {% if form.email.errors %}has-error{% endif %}" data-field="email">
+                            <label for="{{ form.email.id_for_label }}">{{ form.email.label }} <span class="req">*</span></label>
+                            {{ form.email }}
+                            <span class="field-error" data-error-for="email">{% if form.email.errors %}{{ form.email.errors.0 }}{% endif %}</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group {% if form.subject.errors %}has-error{% endif %}" data-field="subject">
+                        <label for="{{ form.subject.id_for_label }}">{{ form.subject.label }} <span class="req">*</span></label>
+                        {{ form.subject }}
+                        <span class="field-error" data-error-for="subject">{% if form.subject.errors %}{{ form.subject.errors.0 }}{% endif %}</span>
+                    </div>
+
+                    <div class="form-group {% if form.message.errors %}has-error{% endif %}" data-field="message">
+                        <label for="{{ form.message.id_for_label }}">{{ form.message.label }} <span class="req">*</span></label>
+                        {{ form.message }}
+                        <span class="field-error" data-error-for="message">{% if form.message.errors %}{{ form.message.errors.0 }}{% endif %}</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                        <span class="btn-label">Send Message</span>
+                        <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
